@@ -1,51 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
   <defs>
     <radialGradient id="shell" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(124 92) rotate(58) scale(292)">
-      <stop stop-color="#eaffee" stop-opacity=".96"/>
-      <stop offset=".43" stop-color="#b2f8db" stop-opacity=".8"/>
-      <stop offset=".76" stop-color="#baf9e4" stop-opacity=".65"/>
-      <stop offset="1" stop-color="#75eec5" stop-opacity=".9"/>
+      <stop stop-color="#ecfaf0" stop-opacity=".96"/>
+      <stop offset=".43" stop-color="#bfebda" stop-opacity=".8"/>
+      <stop offset=".76" stop-color="#c1ebdd" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#92dbc4" stop-opacity=".9"/>
     </radialGradient>
     <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(146 131) rotate(56) scale(151)">
-      <stop stop-color="#a7ff80"/>
-      <stop offset=".2" stop-color="#36f329"/>
-      <stop offset=".48" stop-color="#00cf28"/>
-      <stop offset=".8" stop-color="#008d33"/>
-      <stop offset=".92" stop-color="#009b37"/>
-      <stop offset="1" stop-color="#00df4b"/>
+      <stop stop-color="#b9eeb4"/>
+      <stop offset=".2" stop-color="#77dd83"/>
+      <stop offset=".48" stop-color="#4fc276"/>
+      <stop offset=".8" stop-color="#3a9368"/>
+      <stop offset=".92" stop-color="#40a070"/>
+      <stop offset="1" stop-color="#59cf8b"/>
     </radialGradient>
     <radialGradient id="core-highlight" cx=".26" cy=".2" r=".38">
-      <stop stop-color="#f1ffc7" stop-opacity=".35"/>
-      <stop offset=".38" stop-color="#d9ffba" stop-opacity=".1"/>
-      <stop offset="1" stop-color="#c6ffb2" stop-opacity="0"/>
+      <stop stop-color="#f2fadb" stop-opacity=".35"/>
+      <stop offset=".38" stop-color="#def5d3" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#cdf1cb" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="upper-sheen" x1="110" y1="39" x2="184" y2="125" gradientUnits="userSpaceOnUse">
       <stop stop-color="#fff" stop-opacity=".88"/>
-      <stop offset="1" stop-color="#ecfff3" stop-opacity="0"/>
+      <stop offset="1" stop-color="#edfaf2" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="lower-sheen" x1="261" y1="267" x2="245" y2="309" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#f6fff0" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#f6ffe6" stop-opacity=".94"/>
-      <stop offset="1" stop-color="#e1ffe9" stop-opacity=".16"/>
+      <stop stop-color="#f6fbef" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f4f9e7" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#e3f5e7" stop-opacity=".16"/>
     </linearGradient>
     <radialGradient id="glint">
-      <stop stop-color="#fffef0"/>
-      <stop offset=".25" stop-color="#ffffe9" stop-opacity=".86"/>
-      <stop offset="1" stop-color="#ffffed" stop-opacity="0"/>
+      <stop stop-color="#fffdf2"/>
+      <stop offset=".25" stop-color="#fcfbeb" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#fcfbee" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="shell-clip">
       <circle cx="180" cy="180" r="170"/>
     </clipPath>
   </defs>
-  <circle cx="180" cy="180" r="170" fill="url(#shell)" stroke="#a2fbd5" stroke-width="2"/>
+  <circle cx="180" cy="180" r="170" fill="url(#shell)" stroke="#ade4cd" stroke-width="2"/>
   <g clip-path="url(#shell-clip)">
     <path d="M14 155C47 66 201 45 257 35C196 2 73 2 30 85Z" fill="url(#upper-sheen)" opacity=".7"/>
     <path d="M11 299C96 356 316 263 350 180C347 260 304 321 237 343C152 373 48 348 11 299Z" fill="url(#lower-sheen)"/>
-    <circle cx="180" cy="181" r="86" fill="url(#core)" stroke="#c7ffb5" stroke-width="1.2"/>
+    <circle cx="180" cy="181" r="86" fill="url(#core)" stroke="#cbeec9" stroke-width="1.2"/>
     <circle cx="180" cy="181" r="85.5" fill="url(#core-highlight)"/>
     <path d="M97 165C114 139 161 117 209 111C162 87 106 110 97 165Z" fill="url(#upper-sheen)" opacity=".55"/>
     <ellipse cx="78" cy="48" rx="31" ry="27" fill="url(#glint)"/>
     <ellipse cx="254" cy="278" rx="36" ry="14" transform="rotate(-28 254 278)" fill="url(#glint)" opacity=".58"/>
   </g>
-  <circle cx="180" cy="180" r="168.5" stroke="#effff4" stroke-opacity=".85"/>
+  <circle cx="180" cy="180" r="168.5" stroke="#eef9f0" stroke-opacity=".85"/>
 </svg>
