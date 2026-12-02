@@ -14,9 +14,9 @@
       <stop offset=".92" stop-color="#009b37"/>
       <stop offset="1" stop-color="#00df4b"/>
     </radialGradient>
-    <radialGradient id="core-highlight" cx=".26" cy=".2" r=".48">
-      <stop stop-color="#f1ffc7" stop-opacity=".7"/>
-      <stop offset=".38" stop-color="#d9ffba" stop-opacity=".2"/>
+    <radialGradient id="core-highlight" cx=".26" cy=".2" r=".38">
+      <stop stop-color="#f1ffc7" stop-opacity=".35"/>
+      <stop offset=".38" stop-color="#d9ffba" stop-opacity=".1"/>
       <stop offset="1" stop-color="#c6ffb2" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="upper-sheen" x1="110" y1="39" x2="184" y2="125" gradientUnits="userSpaceOnUse">
