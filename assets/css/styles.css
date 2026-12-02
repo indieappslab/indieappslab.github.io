@@ -854,6 +854,11 @@ main {
   --reveal-delay: 86ms;
 }
 
+.app-slide:nth-child(10) {
+  --reveal-x: 34px;
+  --reveal-delay: 86ms;
+}
+
 .app-slide--lux {
   --card-color: #d9a441;
   --card-color-2: #58b99b;
@@ -892,6 +897,21 @@ main {
 .app-slide--pickly {
   --card-color: #8a6bc2;
   --card-color-2: #d7894f;
+}
+
+.app-slide--invoicemaker {
+  --card-color: #1e7b6f;
+  --card-color-2: #4d83b5;
+}
+
+.app-slide--sounds {
+  --card-color: #3b86b6;
+  --card-color-2: #8a6bc2;
+}
+
+.app-slide--wheeloflife {
+  --card-color: #326c97;
+  --card-color-2: #6bb98b;
 }
 
 .slide-media {
