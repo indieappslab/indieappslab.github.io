@@ -112,8 +112,8 @@ main {
   top: 0;
   z-index: 20;
   border-bottom: 1px solid var(--border);
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
-  backdrop-filter: blur(22px) saturate(150%);
+  /* Keep scrolling content out of the sticky header's paint work. */
+  background: var(--bg);
 }
 
 .header-inner {
@@ -360,7 +360,6 @@ main {
     radial-gradient(circle at 64% 38%, rgba(255, 250, 226, 0.74), transparent 24%),
     radial-gradient(circle at 72% 58%, rgba(51, 139, 118, 0.2), transparent 34%),
     radial-gradient(circle at 42% 80%, rgba(181, 130, 45, 0.14), transparent 36%);
-  filter: blur(34px);
   opacity: 0.82;
   pointer-events: none;
 }
@@ -373,7 +372,6 @@ main {
   height: 680px;
   object-fit: cover;
   object-position: 70% center;
-  filter: drop-shadow(0 42px 68px rgba(47, 43, 34, 0.24));
   mask-image:
     linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.1) 8%, #000 26%),
     linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.42) 6%, #000 16%, #000 82%, rgba(0, 0, 0, 0.42) 94%, transparent 100%);
@@ -730,14 +728,11 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 26px;
   align-items: stretch;
-  perspective: 1400px;
 }
 
 .app-slide {
   --card-color: var(--accent);
   --card-color-2: var(--gold);
-  --reveal-x: -34px;
-  --reveal-delay: 0ms;
   min-height: 0;
   display: grid;
   grid-template-columns: minmax(214px, 0.9fr) minmax(0, 1fr);
@@ -756,34 +751,13 @@ main {
   overflow: hidden;
   position: relative;
   scroll-margin-top: 112px;
-  transition:
-    transform var(--transition),
-    border-color var(--transition),
-    box-shadow var(--transition);
+  transition: transform var(--transition);
 }
 
-.supports-scroll-reveal .is-reveal-pending {
-  opacity: 0;
-  transition:
-    opacity 620ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color var(--transition),
-    box-shadow var(--transition);
-  transition-delay: var(--reveal-delay);
-  will-change: opacity;
-}
-
-.supports-scroll-reveal .is-reveal-pending.is-visible,
-.supports-scroll-reveal .app-slide.is-visible,
-.supports-scroll-reveal .reveal-panel.is-visible {
-  opacity: 1;
-}
-
-.app-slide:hover {
-  box-shadow:
-    0 34px 90px rgba(47, 43, 34, 0.18),
-    inset 0 1px 0 rgba(255, 255, 255, 0.78),
-    inset 0 -1px 0 color-mix(in srgb, var(--card-color) 18%, rgba(50, 47, 39, 0.08));
-  transform: translateY(-6px) scale(1.01);
+@media (hover: hover) and (pointer: fine) {
+  .app-slide:hover {
+    transform: translateY(-3px);
+  }
 }
 
 .app-slide::before {
@@ -812,51 +786,6 @@ main {
 .app-slide > * {
   position: relative;
   z-index: 1;
-}
-
-.app-slide:nth-child(1) {
-  --tile-index: 0;
-}
-
-.app-slide:nth-child(2) {
-  --tile-index: 1;
-  --reveal-x: 34px;
-  --reveal-delay: 86ms;
-}
-
-.app-slide:nth-child(3) {
-  --tile-index: 2;
-}
-
-.app-slide:nth-child(4) {
-  --tile-index: 3;
-  --reveal-x: 34px;
-  --reveal-delay: 86ms;
-}
-
-.app-slide:nth-child(5) {
-  --tile-index: 4;
-}
-
-.app-slide:nth-child(6) {
-  --tile-index: 5;
-  --reveal-x: 34px;
-  --reveal-delay: 86ms;
-}
-
-.app-slide:nth-child(7) {
-  --tile-index: 6;
-}
-
-.app-slide:nth-child(8) {
-  --tile-index: 7;
-  --reveal-x: 34px;
-  --reveal-delay: 86ms;
-}
-
-.app-slide:nth-child(10) {
-  --reveal-x: 34px;
-  --reveal-delay: 86ms;
 }
 
 .app-slide--lux {
@@ -936,8 +865,7 @@ main {
   inset: auto 12% -18px;
   height: 74px;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--card-color) 28%, transparent);
-  filter: blur(24px);
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--card-color) 28%, transparent), transparent 70%);
   opacity: 0.46;
 }
 
@@ -1322,8 +1250,6 @@ main {
 }
 
 .studio-panel {
-  --reveal-x: -34px;
-  --reveal-delay: 0ms;
   padding: 34px;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -1583,9 +1509,6 @@ main {
     padding: 2px 0 0;
   }
 
-  .supports-scroll-reveal .is-reveal-pending {
-    transition-delay: 0ms;
-  }
 }
 
 @media (max-width: 420px) {
@@ -1670,13 +1593,12 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .app-slide,
-  .app-slide.is-visible,
-  .app-slide:hover,
-  .reveal-panel,
-  .reveal-panel.is-visible {
-    opacity: 1;
-    filter: none;
+  .app-slide:hover {
     transform: none;
     transition: none;
   }
