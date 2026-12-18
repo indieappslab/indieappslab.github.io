@@ -1,1 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proovia – Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Proovia by Indie Apps Lab. Learn how Proovia handles job photos, client details, location, signatures, reports and backups on your device." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>
+    try {
+      const theme = localStorage.getItem("indieappslab-theme");
+      document.documentElement.dataset.theme = theme === "light" || theme === "dark" ? theme : "auto";
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20260520-no-jump-4" />
+  <script defer src="../../assets/js/main.js?v=20260520-no-jump-4"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="brand"><span class="brand-mark"></span><span class="brand-text">Indie Apps Lab</span></a>
+      <nav class="nav">
+        <a href="../../index.html#apps">Apps</a>
+        <a href="../../index.html#studio">Studio</a>
+        <a href="/contact/">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme"><span class="theme-toggle-icon">🌗</span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section legal-page">
+      <div class="container narrow">
+        <h1>Privacy Policy – Proovia</h1>
+        <p class="muted">Last updated: <strong>2026-12-18</strong></p>
 
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy explains how <strong>Proovia</strong>, a mobile app developed by <strong>Indie Apps Lab</strong> (“we”, “us”), handles information when you document jobs, compare photos, record approvals and prepare reports.</p>
+        <p><strong>Your workspace is stored on your device.</strong> We do not operate a server that receives or synchronizes your jobs, photos or client records. You decide which files to export and where to send them.</p>
+
+        <h2>2. Key Points at a Glance</h2>
+        <ul class="app-feature-list">
+          <li>No account or sign-in is required.</li>
+          <li>You can manage jobs and generate PDF reports offline.</li>
+          <li>Attaching your current location, enabling reminders and locking the app are optional.</li>
+          <li>This version contains no advertising, analytics, tracking or third-party crash-reporting SDKs.</li>
+          <li>Anyone with access to an unencrypted export may be able to read its contents, including client details and original photos.</li>
+        </ul>
+
+        <h2>3. Information Stored on Your Device</h2>
+        <p>Depending on the features you use, Proovia saves the following information in its local database and files.</p>
+        <ul class="app-feature-list">
+          <li><strong>Jobs and clients.</strong> Names, contact details, site addresses, areas, dates, priorities, job status, notes, checklists, defects, changes to the work and a local history of job activity help you organize and document each project.</li>
+          <li><strong>Photos and attachments.</strong> Proovia stores copies of photos you take or select, captions, annotations, timestamps and file sources. It calculates file hashes on your device so you can check whether a file matches the saved copy.</li>
+          <li><strong>Approvals.</strong> When someone signs on your device, Proovia saves the signer’s name, role, approval statement and handwritten signature image with the job. The app does not use handwriting to identify people or independently verify a signer’s identity.</li>
+          <li><strong>Business and financial records.</strong> Company details, logos, tax identifiers, estimates, invoices, line items, amounts, currencies and payment records help you prepare documents and track balances. Recording a payment does not transfer money.</li>
+          <li><strong>Preferences.</strong> Proovia saves settings such as language, appearance, currency, reminder preferences and app lock status locally.</li>
+        </ul>
+        <p>If you record information about clients, workers or other people, make sure you have permission or another appropriate basis to photograph them, record their details or share their information.</p>
+
+        <h2>4. Camera, Photos and Location</h2>
+        <p>Proovia uses your device’s camera or photo picker when you choose to take or import photos. It can also use the system file picker to open a backup you select. It does not scan your entire photo library or read your address book.</p>
+        <h3>4.1 Location You Choose to Attach</h3>
+        <p>When you select <strong>Attach current location</strong> or refresh the location, Proovia requests a location reading from your device while the app is in use. Depending on your permissions, the reading may include precise coordinates, an accuracy estimate and a timestamp. This records where your device was when you attached the location, which may differ from where the photo was taken.</p>
+        <p>You can remove the location before saving, decline permission or revoke it in device settings. Proovia does not track your location in the background. Revoking permission does not erase locations already saved with a job.</p>
+        <h3>4.2 Information Already in a Photo</h3>
+        <p>An image may already contain metadata (EXIF), including the capture date, camera model and GPS coordinates. Proovia can read available metadata locally. Original files may retain it even if you never grant Proovia location permission.</p>
+        <p><strong>Editing creates a separate copy.</strong> Covering a face or address hides it only in the edited image. The original remains in the job, and the edited record keeps any location attached to the original. Check which images and location details are included before you share a report or archive.</p>
+
+        <h2>5. Reports, Sharing and Backups</h2>
+        <ul class="app-feature-list">
+          <li><strong>PDF documents.</strong> Proovia creates reports, estimates and invoices on your device using bundled fonts. Reports may include job and client details, photos, signatures, timestamps and attached locations. Review the preview before printing or sharing.</li>
+          <li><strong>Evidence ZIP archives.</strong> A job archive can include original and edited photos, signatures, job records, activity history, locations and file hashes. The archive can contain more information than a PDF you prepared for a client.</li>
+          <li><strong>Manual backups.</strong> A backup may contain records and media from multiple jobs, client and business information, templates and settings. A password-protected backup uses encryption. Keep your password separate from the file. We cannot recover a forgotten backup password.</li>
+          <li><strong>Unencrypted files.</strong> Proovia does not password-protect PDF documents, evidence ZIP archives or backups exported using the unencrypted JSON option. Store these files securely and share them only with intended recipients.</li>
+        </ul>
+        <p>When you choose a destination, the recipient, email app, messaging service, printer or storage provider may receive a copy. Those services handle files under their own privacy policies. A folder you choose may automatically synchronize with a cloud service.</p>
+
+        <h2>6. Device Security and Notifications</h2>
+        <p><strong>App lock.</strong> If enabled, Proovia asks your operating system to authenticate you using a supported device credential or biometric method. Proovia receives the authentication result. It does not receive your PIN, password, fingerprint or facial data. App lock controls access to the interface and does not separately encrypt the workspace or protect exported copies.</p>
+        <p><strong>Android reminders.</strong> If you enable notifications, Proovia schedules reminders locally using deadline dates and generic wording. Reminders do not display client names, site addresses or invoice amounts. Android may reschedule reminders after a restart. You can disable them in the app or in device settings.</p>
+        <p><strong>System backups.</strong> Proovia disables Android Auto Backup and requests that Android exclude app data from cloud backup and device transfers. Device and operating system behavior may vary. Keep a password-protected backup if you need to transfer or recover your workspace.</p>
+
+        <h2>7. Third-Party Services and Support</h2>
+        <p>We do not sell personal information, use it for targeted advertising or automatically send your workspace to third parties. If you open a website, Google Play or your email app from Proovia, the service you open may process information such as your IP address, device details or feedback under its own policies.</p>
+        <p>If you email us, we receive your email address, message and any attachments you send. We use this information to respond and investigate the issue. Our email provider processes that correspondence. Please remove confidential client details before contacting us. We may disclose information we hold when required by law.</p>
+
+        <h2>8. Data Retention and Deletion</h2>
+        <ul class="app-feature-list">
+          <li><strong>Local records.</strong> Your workspace remains on your device until you delete records, clear app storage or uninstall Proovia. Archiving a job keeps its records. Deleting a client from the directory may leave copies of their details in existing jobs and documents.</li>
+          <li><strong>Job files.</strong> Deleting a job removes its records and attempts to remove its associated files from app storage. To remove all local app data, including temporary files and any remaining media, clear the app’s storage in device settings or uninstall it.</li>
+          <li><strong>Other copies.</strong> Deleting a job or uninstalling Proovia does not remove photos from your gallery or files already exported, backed up, printed or shared. Delete those copies separately or contact the recipient.</li>
+          <li><strong>Support messages.</strong> We keep correspondence only as long as needed to handle your request, resolve related issues or meet legal obligations. You can request deletion using the email below.</li>
+        </ul>
+
+        <h2>9. Children’s Privacy</h2>
+        <p>Proovia is a professional tool for documenting work. It is not directed at children. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, please contact us so we can review and address it.</p>
+
+        <h2>10. Your Choices and Rights</h2>
+        <p>You control your device permissions and decide what to save, export or share. We cannot remotely access, correct, restore or delete your local workspace. If a contractor or another business used Proovia to record your information, contact that business directly about its records.</p>
+        <p>Depending on applicable law, you may have rights to access, correct or delete personal information we hold, restrict or object to its use, or lodge a complaint with a data protection authority. To exercise your rights regarding information you sent us, contact us below.</p>
+
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>We may update this policy when Proovia’s features, data practices or legal requirements change. We will post revisions here and update the date at the top of this page.</p>
+
+        <h2>12. Contact</h2>
+        <p>Developer and privacy contact: <strong>Indie Apps Lab</strong></p>
+        <p>Email: <a href="mailto:indieappslab+proovia@gmail.com">indieappslab+proovia@gmail.com</a></p>
+        
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Indie Apps Lab</span>
+      <span class="footer-links">
+        <a href="../../index.html#studio">Studio</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="/careers/">Careers</a>
+        <a href="/contact/">Contact</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
